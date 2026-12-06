@@ -1,0 +1,10 @@
+# Core HTTP client for OpenAlex & Semantic Scholar APIs
+requests>=2.31.0
+
+# Google Scholar browser-assisted retrieval (recommended --gs-browser mode)
+selenium>=4.18.0
+
+# Optional headless Google Scholar fallback (pinned to avoid upstream breaking changes)
+scholarly>=1.7.11
+bibtexparser<2
+httpx<0.28
