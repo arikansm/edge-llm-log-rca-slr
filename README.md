@@ -1,4 +1,4 @@
-# Edge-Based Log Root Cause Analysis with Lightweight LLMs — PRISMA 2020 Reproduction Package
+# PRISMA 2020 Reproduction Package (edge-llm-log-rca-slr)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB.svg)](https://www.python.org/)
@@ -22,7 +22,6 @@ This repository provides the reproducible **PRISMA 2020** literature retrieval, 
 | `PRISMA_2020_Screening_Audit_Log.zip` | Compressed archive containing `PRISMA_2020_Screening_Audit_Log.xlsx`, the complete 5-sheet PRISMA 2020 screening workbook documenting study-level inclusion/exclusion decisions and specific rationales for **all 1,206 deduplicated database records + 7 snowballing studies + 12 preprint-to-peer-reviewed canonicalizations** *(packaged as a standalone `.zip` archive to prevent search-engine indexing of excluded candidate records)*. |
 | `archived_data_files.zip` | Frozen December 3, 2026 retrieval and audit snapshot (`Archived Data Files/`): `gs_results.json` (181 raw Google Scholar records), `s2_results.json` (753 raw Semantic Scholar Bulk API records), `openalex_results.json` (937 raw OpenAlex title+abstract records), `prisma_deduplicated_corpus.json` (`n = 1,206` unique records), `prisma_retrieval_metadata.json`, and `prisma_audit_report.json` (`N = 71` full machine-readable audit report). |
 | `requirements.txt` | Python dependencies for running the retrieval and audit scripts. |
-| `CITATION.cff` | Machine-readable citation metadata. |
 | `LICENSE` | MIT License. |
 
 > **Tip for Reviewers:** You can verify the entire `N = 71` canonical audit immediately after cloning by running `python 02_audit_canonical_corpus.py` (`02` automatically reads the frozen December 3, 2026 snapshot from `archived_data_files.zip` if not yet extracted). To also re-run Step 1 deduplication offline in under 2 seconds, extract the three raw JSON files from `archived_data_files.zip` into the repository root and run `--merge-only`.
